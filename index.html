@@ -1,450 +1,133 @@
-# TRAINLOG – personlig treningsdagbok
-
-Bygg en komplett, fungerende personlig treningsapp for iPhone. Appen skal være en kombinasjon av treningsdagbok, treningsplanlegger, kostholdslogg og personlig progresjonsassistent.
-
-## 1. Design og brukeropplevelse
-
-Dette er den viktigste designinstruksen:
-
-Appen skal ha et **lyst, svært minimalistisk og tidløst design**.
-
-Visuell retning:
-- Inspirert av gammeldagse treningsdagbøker, papir og blyant.
-- Varm, lys bakgrunn – gjerne off-white eller papirfarge.
-- Mørk grå eller nesten svart tekst.
-- Diskrete blyantaktige linjer og håndtegnede detaljer.
-- Enkel typografi med god lesbarhet.
-- God luft mellom elementene.
-- Små, diskrete ikoner.
-- Ingen sterke farger, gradienter eller unødvendige animasjoner.
-- Ingen store fargerike dashboardkort.
-- Ingen overdreven bruk av grafer.
-- Ingen gamification, poeng, medaljer eller masete varsler.
-
-Tenk: en moderne, digital treningsdagbok skrevet med blyant.
-
-**Brukeropplevelsen skal være ekstremt intuitiv.**
-- De viktigste funksjonene skal være tilgjengelige med ett trykk.
-- Det skal være enkelt å starte en økt og registrere et sett.
-- Vis bare informasjon som er relevant akkurat nå.
-- Skjul avanserte detaljer til brukeren ber om dem.
-- Unngå unødvendige bekreftelser og spørsmål.
-- Ikke overless skjermbildene med informasjon.
-- Bruk korte, naturlige tekster.
-- Appen skal fungere godt på iPhone og være enkel å bruke med én hånd.
-
-## 2. Hovedmeny
-
-Bruk maksimalt fem hovedområder:
-
-1. **I dag** – dagens økt, status og neste steg.
-2. **Trening** – treningsprogram, øvelser og historikk.
-3. **Kosthold** – mat, kalorier og protein.
-4. **Fremgang** – vekt, kroppsmål og treningsprogresjon.
-5. **Mer** – utstyr, innstillinger, restitusjon og eksport.
-
-Ikke legg til flere hovedmenypunkter uten at det er nødvendig.
-
-## 3. Personlige mål og kroppsdata
-
-- Høyde: 188 cm
-- Vekt: ca. 90 kg
-- Alder: 32 år
-- Kjønn: Mann
-- Proteinmål: ca. 150 g daglig
-- Estimert vedlikehold: 2850–3050 kcal
-- Tidligere foreslått mål ved moderat vektnedgang: ca. 2475 kcal
-
-Alle tall skal kunne endres.
-
-Hovedmålet er å bygge en muskuløs, atletisk fysikk med:
-- Brede skuldre.
-- Stor brystmuskulatur.
-- Bred V-formet rygg.
-- Større armer og underarmer.
-- Sterk og synlig kjernemuskulatur.
-- Sterke bein og sete.
-- God kondisjon, utholdenhet og eksplosivitet.
-
-## 4. Tilgjengelig utstyr
-
-Appen må alltid ta hensyn til dette utstyret:
-
-**Fast tilgjengelig hjemme:**
-- Kroppsvekt.
-- Kettlebell på 16 kg.
-- Kettlebell på 24 kg.
-- Tungt treningsstrikk.
-- Hoppetau på 0,5 kg.
-
-**Tilgjengelig på utegym:**
-- Pullupbar.
-- Dipsbar.
-- Gymringer.
-
-Brukeren skal kunne angi om han har tilgang på utegym den aktuelle dagen.
-
-Gymringer skal bare foreslås når utegym er valgt som tilgjengelig. Appen skal kunne bruke ringene til relevante øvelser som ringroing, ringpushups og andre passende ringøvelser.
-
-Ikke forutsett tilgang på manualer, treningsapparater eller andre vekter.
-
-Ikke forutsett at strikk kan festes sikkert. Nedtrekk med strikk krever et egnet høyt festepunkt.
-
-Pullups, dips og hengende beinhev krever egnet utstyr på utegym.
-
-Appen skal kunne foreslå alternativer når utstyr mangler.
-
-## 5. Fast treningsprogram
-
-Fire styrkeøkter per uke. Standard er to arbeidssett per øvelse.
-
-### Mandag – Overkropp A
-- Pushups – 2 × 12–20
-- Enarms kettlebellroing – 2 × 12–15 per arm
-- Roing med tungt strikk – 2 × 12–15
-- Pike pushups – 2 × 8–12
-- Sidehev med strikk – 2 × 12–15
-- Liggende beinhev – 2 × 12–15
-
-### Tirsdag – Underkropp A
-- Goblet squat – 2 × 15
-- Bulgarian split squat – 2 × 12 per bein
-- Kettlebell rumensk markløft – 2 × 12–15
-- Ettbeins glute bridge – 2 × 12 per bein
-- Lårcurl med strikk – 2 × 15
-- Tåhev – 2 × 20
-
-Kettlebellmarkløft skal kunne gjennomføres med 16 eller 24 kg. Registrer alltid faktisk belastning.
-
-### Torsdag – Overkropp B
-- Pullups – 2 × 5–10
-- Dips – 2 × 8–12
-- Føttene hevet pushups – 2 × 10–15
-- Nedtrekk med strikk – 2 × 12–15
-- Face pulls med strikk – 2 × 15
-- Kettlebell skulderpress – 2 × 8–12 per arm
-- Bicepscurl med strikk – 2 × 12–15
-- Diamant-pushups – 2 × 8–12
-- Hengende beinhev – 2 × 8–15
-- Omvendt bicepscurl med strikk – 2 × 12–15
-- Farmer's carry – 2 × 30–60 sekunder per side
-
-Når utegym ikke er tilgjengelig:
-- Bytt pullups med en egnet roøvelse.
-- Bytt dips med en egnet pushupvariant.
-- Bytt hengende beinhev med liggende beinhev.
-- Bytt nedtrekk med enarms kettlebellroing dersom det ikke finnes et sikkert festepunkt.
-
-Kettlebell windmill, 16 kg – 2 × 5 per side, er et alternativ til skulderpress, ikke en automatisk ekstraøvelse.
-
-### Lørdag – Underkropp B
-- Kettlebell sumo squat – 2 × 15
-- Reverse lunges – 2 × 10 per bein
-- Ettbeins kettlebell RDL – 2 × 10 per bein
-- Glute bridge – 2 × 20
-- Sideveis gange med strikk – 2 × 12 per side
-- Crunches – 2 × 20
-
-Ikke legg til nye øvelser i det faste programmet uten at brukeren godkjenner det.
-
-## 6. Øvelsesbibliotek
-
-Lag et søkbart og enkelt bibliotek med øvelser innen:
-- Bryst.
-- Skuldre.
-- Rygg.
-- Biceps og armer.
-- Underarmer og grep.
-- Mage og kjernemuskulatur.
-- Bein og sete.
-- Kondisjon.
-
-Ta med øvelsene fra treningsprogrammet og disse tilleggene:
-
-- Ringroing.
-- Ringpushups.
-- Kettlebell windmill.
-- Kettlebellkompleks.
-- Wrist curls.
-- Reverse wrist curls.
-- Dragon raises.
-- Ekstern rotasjon med strikk.
-
-Hver øvelse skal ha navn, muskelgruppe, nødvendig utstyr, kort teknikkbeskrivelse, vanlige feil, anbefalte repetisjoner og historiske resultater.
-
-Kettlebellkompleks er en egen brukerdefinert øvelse, ikke kettlebell halo. Én sekvens består av:
-1. Curl mot venstre side av hodet.
-2. Curl mot høyre side av hodet.
-3. Curl opp og bak hodet.
-4. Vanlig bicepscurl.
-5. En ny vanlig bicepscurl.
-
-Bruk 16 kg. Registrer komplette sekvenser, ikke enkeltbevegelser. Tidligere dosering: 2–3 sett × 5–8 sekvenser.
-
-Wrist curls og reverse wrist curls skal ikke foreslås dersom de fremkaller smerter i venstre albue.
-
-## 7. Treningslogg
-
-Dette er en av appens viktigste funksjoner.
-
-Når brukeren starter en økt:
-- Vis dagens plan.
-- Vis forrige resultat for hver øvelse.
-- Vis foreslått mål for dagens økt.
-- La brukeren registrere repetisjoner og belastning direkte.
-- La brukeren krysse av fullførte øvelser.
-- La brukeren legge til kommentarer og RIR/RPE.
-- La brukeren bytte øvelse dersom utstyr mangler.
-
-Det skal være svært enkelt å registrere sett. Unngå unødvendige skjemaer.
-
-Appen skal automatisk hente siste registrerte resultat for øvelsen.
-
-Skill tydelig mellom planlagte og gjennomførte resultater. Ikke finn på manglende tall.
-
-## 8. Progresjonssystem
-
-Bruk dobbel progresjon:
-1. Start innenfor repetisjonsområdet.
-2. Øk repetisjonene gradvis.
-3. Når alle sett når øvre grense med god teknikk, øk belastningen eller vanskelighetsgraden.
-4. Gå tilbake til nedre del av området og bygg opp igjen.
-
-Når vekten ikke kan økes:
-- Øk repetisjoner ved behov.
-- Bruk langsommere senkefase.
-- Legg inn pauser.
-- Bruk større bevegelsesutslag.
-- Bruk ettbeins- eller enarmsvarianter.
-- Velg vanskeligere kroppsvektvarianter.
-
-Ikke anta at flere repetisjoner alltid er bedre.
-
-Standard intensitet:
-- 1–3 repetisjoner i reserve.
-- 60–120 sekunder pause.
-- Kontrollert teknikk.
-- Ikke press alle sett til fullstendig utmattelse.
-
-Registrer RIR eller RPE.
-
-Appens forslag skal bygge på faktiske loggede data. Ikke gi generiske progresjonsvarsler uten grunnlag.
-
-## 9. Kondisjonslogg
-
-Egen, enkel registrering for:
-
-**Hoppetau – 0,5 kg**
-- Standard: 10 × 50 sekunder, 10 sekunder pause.
-- Alternativ: 5 × 2 minutter, 20 sekunder pause.
-- Registrer intervaller, arbeidstid, pauser, total tid og intensitet.
-- Registrer eventuelle smerter i legger, føtter eller akillessener.
-
-**Bakkedrag**
-- Standard: 6 × 15–20 sekunder.
-- Rolig gange ned som pause.
-- Registrer antall drag, varighet, stigning, pause og intensitet.
-- Ikke kombiner automatisk med tung beinøkt.
-
-**Løping**
-- Registrer distanse, tid, tempo, puls hvis tilgjengelig og opplevd intensitet.
-
-Mulig ukestruktur:
-- Onsdag: Bakkedrag.
-- Fredag: Hoppetau.
-- Søndag: Hvile eller rolig gåtur.
-
-Dette skal være fleksibelt.
-
-## 10. Kostholdslogg
-
-Lag en enkel kostholdsdel som viser:
-- Kalorier.
-- Protein.
-- Karbohydrater.
-- Fett.
-- Fiber.
-
-Daglig proteinmål: 150 g.
-
-Kalorimål skal kunne justeres mellom:
-- Vedlikehold.
-- Muskelbygging.
-- Moderat fettredusering.
-
-Brukeren skal kunne:
-- Legge inn mat manuelt.
-- Registrere gram og porsjoner.
-- Lagre måltider.
-- Lagre favorittmåltider.
-- Registrere drikke og kosttilskudd.
-- Se hvor mye protein og kalorier som gjenstår.
-
-Matberegninger skal kunne redigeres. Skill mellom estimert og nøyaktig næringsinnhold.
-
-Legg inn disse matvarene som mulige hurtigvalg:
-- Egg, kjøttdeig, tunfisk, peppermakrell, kokt skinke, medisterkaker.
-- Cottage cheese, proteinmelk, proteinyoghurt, kefir.
-- Brie, parmesan.
-- Poteter, pasta, ris, havregryn, banan, hjemmelagde rundstykker.
-- Smør, olivenolje, mandler, pesto, honning, sjokolade.
-- LobNobs, fuet, kakao og helmelk.
-
-Favorittfrokost som kan lagres og redigeres:
-- 200 g kjøttdeig.
-- 4 egg.
-- Litt smør.
-- 1 banan.
-- 1 glass kefir.
-
-Tidligere estimat: ca. 970–1125 kcal og 71–76 g protein.
-
-## 11. Kroppsvekt og kroppsmål
-
-Registrer:
-- Kroppsvekt.
-- Midjemål.
-- Brystmål.
-- Overarmsmål.
-- Underarmsmål.
-- Lårmål.
-- Eventuell fettprosent.
-- Bilder av fysikkutvikling.
-
-Vis utvikling over tid på en enkel og oversiktlig måte.
-
-Bruk ukentlige gjennomsnittsvekter og trendlinjer. Ikke overreager på daglige vektendringer.
-
-Kaloribehovet skal kunne justeres ut fra faktisk vektutvikling.
-
-## 12. Restitusjon og smerter
-
-En enkel daglig registrering av:
-- Søvn.
-- Energi.
-- Muskelstølhet.
-- Treningslyst.
-- Smerter.
-- Opplevd restitusjon.
-
-Det er tidligere registrert langvarige smerter på innsiden av venstre albue, blant annet ved enkelte trekkbevegelser, pullups og statisk heng.
-
-Appen skal:
-- La brukeren registrere smerte fra 0–10.
-- Registrere hvilken øvelse som utløser smerte.
-- Registrere om smerten kommer under eller etter trening.
-- Ikke automatisk foreslå økt belastning ved registrert smerte.
-- Foreslå å redusere eller stoppe en provoserende øvelse.
-- Anbefale fysioterapeut ved vedvarende eller tilbakevendende smerter.
-
-Ved dårlig søvn, energi eller restitusjon skal appen kunne foreslå redusert volum, rolig kondisjon eller hvile.
-
-## 13. Kosttilskudd
-
-Enkel avkrysning og registrering av:
-- Kreatin.
-- Ashwagandha / KSM-66.
-
-Registrer dosering, tidspunkt, startdato og eventuelle opplevde effekter eller bivirkninger. Ikke gi automatiske medisinske påstander.
-
-## 14. Treningshistorikk som skal legges inn
-
-Legg inn disse faktiske registreringene:
-
-**17. desember 2026**
-- Bulgarian split squat: 2 × 15 per bein.
-- Markløft med tungt strikk: 2 × 30.
-- Goblet squat, 16 kg: 2 × 15.
-- Diamant-pushups: 2 × 10.
-- Kettlebellkompleks: 4 × 10.
-
-**25. desember 2026**
-- Overkropp B.
-- Enarms kettlebellroing i stedet for nedtrekk med strikk.
-- Kettlebell windmill, 16 kg: 2 × 5 per side i stedet for skulderpress.
-- Andre øvelser ble gjennomført, men eksakte repetisjoner er ikke registrert.
-
-**28. desember 2026**
-- Overkropp A: fullført.
-- Bakkedrag: 5 × 20 sekunder.
-- Hoppetau, 0,5 kg: 10 × 50 sekunder.
-- Pause hoppetau: 10 sekunder.
-
-Ikke fyll inn ukjente resultater.
-
-## 15. Dashboard – «I dag»
-
-Dette skal være appens viktigste skjerm.
-
-Vis kun det som er nødvendig:
-- Dagens dato.
-- Dagens treningsøkt.
-- En tydelig knapp for å starte økten.
-- Dagens øvelser.
-- Forrige resultat og dagens mål.
-- Om utegym er tilgjengelig.
-- Dagens proteinstatus.
-- Eventuelt en kort progresjonsmerknad.
-
-Hold skjermen rolig og luftig. Ikke vis alle statistikker samtidig.
-
-## 16. Tekniske krav
-
-Bygg første versjon som en Progressive Web App (PWA) som kan installeres på iPhone fra Safari.
-
-Teknologi:
-- HTML.
-- CSS.
-- Vanilla JavaScript.
-- LocalStorage for lagring i første versjon.
-- Ingen betalingspliktige tjenester.
-- Ingen backend i første versjon.
-- Ingen innlogging i første versjon.
-
-Krav:
-- Appen skal fungere på iPhone.
-- Responsivt design.
-- Fungerende navigasjon.
-- Alle knapper skal ha reell funksjon.
-- Data skal lagres automatisk.
-- Data skal overleve at appen lukkes.
-- Mulighet for å eksportere og importere alle data som JSON.
-- Ingen personlige trenings- eller kostholdsdata i et offentlig GitHub-repository.
-- Koden skal være ryddig og enkel å videreutvikle.
-
-Ikke lag en statisk demonstrasjon eller en prototype med døde knapper. Bygg en faktisk fungerende app.
-
-## 17. Prioritering
-
-Bygg i denne rekkefølgen:
-
-**Første versjon**
-1. Design og navigasjon.
-2. Dashboard.
-3. Treningsprogram.
-4. Treningslogg med lagring.
-5. Historikk og progresjon.
-6. Utstyrstilpasning.
-7. JSON-eksport og import.
-
-**Andre versjon**
-1. Kostholdslogg.
-2. Kroppsvekt og kroppsmål.
-3. Kondisjonslogg.
-4. Restitusjon.
-
-**Senere**
-1. Grafer og mer avansert analyse.
-2. Smarte treningsforslag.
-3. AI-assistent.
-4. Synkronisering mellom enheter.
-
-Ikke prøv å bygge alt på én gang. Få første versjon stabil og brukbar før du bygger videre.
-
-## Det viktigste prinsippet
-
-TRAINLOG skal føles som en enkel, personlig treningsdagbok.
-
-Ikke som et treningssenter, ikke som et sosialt nettverk og ikke som et komplisert analyseverktøy.
-
-**Lyst. Minimalistisk. Blyant og papir. Intuitivt. Ingen mas.**
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f2e9">
+<meta name="description" content="TRAINLOG – personlig treningsdagbok">
+<title>TRAINLOG</title>
+<style>
+:root{--paper:#f5f2e9;--paper2:#fbf9f3;--ink:#292923;--muted:#77766d;--line:#d9d4c7;--accent:#65705d;--soft:#e9e5d9;--danger:#8b5c50}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:16px;line-height:1.45}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+.app{max-width:760px;margin:0 auto;min-height:100vh;padding:env(safe-area-inset-top) 18px calc(92px + env(safe-area-inset-bottom))}
+header{padding:26px 4px 16px;border-bottom:1px solid var(--line);display:flex;align-items:flex-end;justify-content:space-between}
+.brand{font-size:25px;letter-spacing:.12em;font-weight:600}
+.subbrand{font-size:12px;color:var(--muted);letter-spacing:.08em;margin-top:2px}
+.date{font-size:13px;color:var(--muted);text-align:right}
+main{padding:24px 2px}
+h1{font-size:29px;font-weight:500;line-height:1.15;margin:0 0 8px}
+h2{font-size:21px;font-weight:500;margin:0 0 12px}
+h3{font-size:17px;font-weight:600;margin:0 0 6px}
+p{margin:6px 0 12px}
+.muted{color:var(--muted);font-size:14px}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:9px}
+.paper-card{background:var(--paper2);border:1px solid var(--line);border-radius:3px;padding:17px;margin:14px 0;box-shadow:1px 2px 0 rgba(50,45,35,.025)}
+.rule{border:0;border-top:1px solid var(--line);margin:18px 0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.stack{display:grid;gap:10px}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper2);padding:11px 16px;border-radius:3px;font-size:14px}
+.btn.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.quiet{background:transparent;color:var(--muted);border-color:transparent;padding:8px}
+.btn.small{padding:7px 10px;font-size:13px}
+button:disabled{opacity:.4;cursor:not-allowed}
+nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:rgba(245,242,233,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:8px max(12px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));display:flex;justify-content:center}
+.navinner{width:100%;max-width:700px;display:flex;justify-content:space-around}
+.navbtn{background:none;border:0;color:var(--muted);font-size:12px;padding:7px 10px;display:grid;gap:2px;justify-items:center}
+.navbtn .symbol{font-size:19px;line-height:1}
+.navbtn.active{color:var(--ink);font-weight:700}
+.exercise{padding:13px 0;border-top:1px solid var(--line)}
+.exercise:first-child{border-top:0}
+.exercise-title{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.exercise-title small{color:var(--muted);font-size:12px}
+.setrow{display:grid;grid-template-columns:38px 1fr 1fr 38px;gap:7px;align-items:center;margin:8px 0}
+.setrow input{width:100%;min-width:0;background:transparent;border:1px solid var(--line);border-radius:3px;padding:8px;text-align:center}
+.setlabel{font-size:12px;color:var(--muted);text-align:center}
+.check{accent-color:var(--accent);width:18px;height:18px}
+.field{display:grid;gap:5px;margin:12px 0}
+.field label{font-size:13px;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;padding:10px;border:1px solid var(--line);background:var(--paper2);border-radius:3px}
+.pill{display:inline-block;border:1px solid var(--line);padding:4px 8px;border-radius:99px;font-size:12px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{padding:12px 0;border-top:1px solid var(--line)}
+.stat strong{display:block;font-size:24px;font-weight:500}
+.empty{padding:28px 10px;text-align:center;color:var(--muted)}
+textarea{resize:vertical}
+.hidden{display:none!important}
+.notice{font-size:12px;color:var(--muted);margin-top:8px}
+a{color:inherit}
+@media(min-width:650px){.app{padding-left:28px;padding-right:28px}main{padding-top:32px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div><div class="brand">TRAINLOG</div><div class="subbrand">DIN PERSONLIGE TRENINGSBOK</div></div>
+  <div class="date" id="todayDate"></div>
+</header>
+<main id="view"></main>
+</div>
+<nav><div class="navinner">
+<button class="navbtn active" data-tab="today"><span class="symbol">⌂</span>I dag</button>
+<button class="navbtn" data-tab="training"><span class="symbol">✎</span>Trening</button>
+<button class="navbtn" data-tab="progress"><span class="symbol">↗</span>Fremgang</button>
+<button class="navbtn" data-tab="more"><span class="symbol">···</span>Mer</button>
+</div></nav>
+<script>
+const KEY='trainlog-v1';
+const plans={
+'Mandag – Overkropp A':[
+['Pushups','Bryst','Kroppsvekt',2,'12–20'],['Enarms kettlebellroing','Rygg','16 eller 24 kg',2,'12–15 per arm'],['Roing med tungt strikk','Rygg','Strikk',2,'12–15'],['Pike pushups','Skuldre','Kroppsvekt',2,'8–12'],['Sidehev med strikk','Skuldre','Strikk',2,'12–15'],['Liggende beinhev','Mage','Kroppsvekt',2,'12–15']],
+'Tirsdag – Underkropp A':[
+['Goblet squat','Bein','16 eller 24 kg',2,'15'],['Bulgarian split squat','Bein','Kroppsvekt / kettlebell',2,'12 per bein'],['Kettlebell rumensk markløft','Bein / sete','16 eller 24 kg',2,'12–15'],['Ettbeins glute bridge','Sete','Kroppsvekt',2,'12 per bein'],['Lårcurl med strikk','Bein','Strikk',2,'15'],['Tåhev','Legger','Kroppsvekt',2,'20']],
+'Torsdag – Overkropp B':[
+['Pullups','Rygg','Utegym',2,'5–10'],['Dips','Bryst / triceps','Utegym',2,'8–12'],['Føttene hevet pushups','Bryst','Kroppsvekt',2,'10–15'],['Nedtrekk med strikk','Rygg','Strikk + sikkert høyt feste',2,'12–15'],['Face pulls med strikk','Skuldre / rygg','Strikk',2,'15'],['Kettlebell skulderpress','Skuldre','16 kg',2,'8–12 per arm'],['Bicepscurl med strikk','Biceps','Strikk',2,'12–15'],['Diamant-pushups','Triceps','Kroppsvekt',2,'8–12'],['Hengende beinhev','Mage','Utegym',2,'8–15'],['Omvendt bicepscurl med strikk','Underarmer','Strikk',2,'12–15'],["Farmer's carry",'Grep','16 eller 24 kg',2,'30–60 sek per side']],
+'Lørdag – Underkropp B':[
+['Kettlebell sumo squat','Bein','16 eller 24 kg',2,'15'],['Reverse lunges','Bein / sete','Kroppsvekt / kettlebell',2,'10 per bein'],['Ettbeins kettlebell RDL','Bein / sete','16 kg',2,'10 per bein'],['Glute bridge','Sete','Kroppsvekt',2,'20'],['Sideveis gange med strikk','Sete','Strikk',2,'12 per side'],['Crunches','Mage','Kroppsvekt',2,'20']]
+};
+const defaults={profile:{weight:90,height:188,age:32,protein:150,calories:2475},gym:false,logs:[],weights:[],food:[],notes:[]};
+let data=load(),tab='today',activeWorkout=null;
+function load(){try{return {...defaults,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return structuredClone(defaults)}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data))}
+function fmtDate(d=new Date()){return d.toLocaleDateString('no-NO',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+document.getElementById('todayDate').textContent=fmtDate();
+function dayPlan(){let d=new Date().getDay();return ({1:'Mandag – Overkropp A',2:'Tirsdag – Underkropp A',4:'Torsdag – Overkropp B',6:'Lørdag – Underkropp B'})[d]||'Ingen fast styrkeøkt i dag'}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));const v=document.getElementById('view');if(tab==='today')v.innerHTML=todayHTML();if(tab==='training')v.innerHTML=trainingHTML();if(tab==='progress')v.innerHTML=progressHTML();if(tab==='more')v.innerHTML=moreHTML();bind()}
+function todayHTML(){let p=dayPlan(),last=data.logs[data.logs.length-1];return `<div class="eyebrow">Dagens side</div><h1>${p==='Ingen fast styrkeøkt i dag'?'Ta dagen som den kommer':p}</h1><p class="muted">${fmtDate()}</p>
+<div class="paper-card"><div class="row"><div><div class="eyebrow">Tilgjengelig utstyr</div><strong>${data.gym?'Utegym tilgjengelig':'Hjemmeutstyr'}</strong></div><label class="row muted"><input id="gymToggle" class="check" type="checkbox" ${data.gym?'checked':''}> Utegym</label></div><p class="notice">Hjemme: kroppsvekt, strikk, hoppetau og kettlebells på 16 og 24 kg. Gymringer, pullupbar og dipsbar brukes når utegym er valgt.</p></div>
+<div class="paper-card"><div class="eyebrow">Neste økt</div><h2>${p==='Ingen fast styrkeøkt i dag'?'Ingen planlagt styrkeøkt':p}</h2><p class="muted">${p!=='Ingen fast styrkeøkt i dag'?(plans[p]||[]).length+' øvelser · 2 arbeidssett som standard':'Du kan se programmet eller registrere en egen økt.'}</p><button class="btn" id="startToday">${p==='Ingen fast styrkeøkt i dag'?'Se treningsprogram':'Start økt'}</button></div>
+<div class="grid2"><div class="stat"><div class="eyebrow">Proteinmål</div><strong>${data.profile.protein} g</strong><span class="muted">per dag</span></div><div class="stat"><div class="eyebrow">Kalorimål</div><strong>${data.profile.calories}</strong><span class="muted">kcal per dag</span></div></div>
+${last?`<div class="paper-card"><div class="eyebrow">Sist registrert</div><strong>${escapeHtml(last.name)}</strong><p class="muted">${new Date(last.date).toLocaleDateString('no-NO')} · ${last.exercises.length} øvelser</p></div>`:''}
+<p class="notice">Treningsdata lagres lokalt på denne enheten.</p>`}
+function trainingHTML(){return `<div class="eyebrow">Treningsboken</div><h1>Programmet</h1><p class="muted">Fire styrkeøkter. To arbeidssett som standard. Du kan endre øvelsene underveis.</p>${Object.keys(plans).map(p=>`<div class="paper-card"><div class="row"><div><h3>${p}</h3><span class="muted">${plans[p].length} øvelser</span></div><button class="btn secondary small" data-start="${p}">Åpne</button></div></div>`).join('')}
+<div class="paper-card"><h3>Kondisjon</h3><p class="muted">Hoppetau: 10 × 50 sek · 10 sek pause<br>Bakkedrag: 6 × 15–20 sek<br>Løping: registrer distanse og tid</p><button class="btn secondary small" id="cardioBtn">Registrer kondisjon</button></div>
+${activeWorkout?workoutHTML():''}`}
+function workoutHTML(){let w=activeWorkout;return `<div class="paper-card" id="workout"><div class="row"><div><div class="eyebrow">Aktiv økt</div><h2>${w.name}</h2></div><button class="btn quiet small" id="closeWorkout">Lukk</button></div><p class="muted">Registrer dagens sett. Belastning kan skrives som kg, strikk eller kroppsvekt.</p>${w.exercises.map((e,i)=>`<div class="exercise"><div class="exercise-title"><div><h3>${escapeHtml(e.name)}</h3><small>${escapeHtml(e.equipment)} · mål ${escapeHtml(e.reps)}</small></div><label><input type="checkbox" class="check done" data-i="${i}" ${e.done?'checked':''}></label></div><div class="setrow"><span class="setlabel">Sett</span><span class="setlabel">Reps / tid</span><span class="setlabel">Belastning</span><span></span></div>${e.sets.map((s,j)=>`<div class="setrow"><span class="setlabel">${j+1}</span><input aria-label="Repetisjoner sett ${j+1}" data-i="${i}" data-j="${j}" data-k="reps" value="${escapeHtml(s.reps)}" placeholder="Reps"><input aria-label="Belastning sett ${j+1}" data-i="${i}" data-j="${j}" data-k="load" value="${escapeHtml(s.load)}" placeholder="kg / variant"><span></span></div>`).join('')}</div>`).join('')}<div class="field"><label>Kommentar til økten</label><textarea id="workoutNote" rows="2" placeholder="Hvordan føltes økten?">${escapeHtml(w.note||'')}</textarea></div><button class="btn" id="finishWorkout">Lagre økt</button></div>`}
+function progressHTML(){let n=data.logs.length,sets=data.logs.reduce((a,l)=>a+l.exercises.reduce((b,e)=>b+e.sets.length,0),0),latest=data.weights.at(-1);return `<div class="eyebrow">Over tid</div><h1>Fremgang</h1><div class="grid2"><div class="stat"><div class="eyebrow">Registrerte økter</div><strong>${n}</strong></div><div class="stat"><div class="eyebrow">Registrerte sett</div><strong>${sets}</strong></div></div><div class="paper-card"><h3>Kroppsvekt</h3><p class="muted">${latest?`Siste registrering: ${latest.kg} kg · ${new Date(latest.date).toLocaleDateString('no-NO')}`:'Ingen vekt registrert ennå.'}</p><div class="field"><label>Ny vekt (kg)</label><input id="weightInput" type="number" step=".1" placeholder="For eksempel 89.5"></div><button class="btn secondary" id="saveWeight">Lagre vekt</button>${data.weights.length?`<hr class="rule">${data.weights.slice(-8).reverse().map(w=>`<div class="row muted"><span>${new Date(w.date).toLocaleDateString('no-NO')}</span><strong>${w.kg} kg</strong></div>`).join('')}`:''}</div><div class="paper-card"><h3>Økthistorikk</h3>${n?data.logs.slice().reverse().map(l=>`<div class="exercise"><strong>${escapeHtml(l.name)}</strong><div class="muted">${new Date(l.date).toLocaleDateString('no-NO')} · ${l.exercises.length} øvelser</div></div>`).join(''):'<p class="muted">Øktene dine vises her når du begynner å logge.</p>'}</div>`}
+function moreHTML(){return `<div class="eyebrow">Personlig</div><h1>Innstillinger</h1><div class="paper-card"><h3>Dine mål</h3><div class="grid2"><div class="field"><label>Proteinmål (g)</label><input id="proteinInput" type="number" value="${data.profile.protein}"></div><div class="field"><label>Kalorimål (kcal)</label><input id="calInput" type="number" value="${data.profile.calories}"></div><div class="field"><label>Høyde (cm)</label><input id="heightInput" type="number" value="${data.profile.height}"></div><div class="field"><label>Alder</label><input id="ageInput" type="number" value="${data.profile.age}"></div></div><button class="btn secondary" id="saveProfile">Lagre mål</button></div>
+<div class="paper-card"><h3>Data og personvern</h3><p class="muted">Data lagres i nettleseren på denne enheten. Eksporter en sikkerhetskopi jevnlig. Data synkroniseres ikke automatisk mellom Mac og iPhone.</p><div class="row"><button class="btn secondary small" id="exportData">Eksporter data</button><label class="btn secondary small">Importer data<input id="importData" type="file" accept="application/json" hidden></label></div></div>
+<div class="paper-card"><h3>Utstyr</h3><p class="muted">Hjemme: kroppsvekt, 16 kg og 24 kg kettlebell, tungt strikk og 0,5 kg hoppetau.</p><p class="muted">Utegym: pullupbar, dipsbar og gymringer. Velg «Utegym» på dagens side når dette er tilgjengelig.</p></div>
+<div class="paper-card"><h3>Om TRAINLOG</h3><p class="muted">En enkel digital treningsdagbok. Ingen konto, sporing eller eksterne analysetjenester.</p></div>`}
+function startPlan(name){let arr=plans[name]||[];activeWorkout={name,started:new Date().toISOString(),note:'',exercises:arr.filter(e=>{if(!data.gym&&['Pullups','Dips','Hengende beinhev'].includes(e[0]))return false;if(!data.gym&&e[0]==='Nedtrekk med strikk')return false;return true}).map(e=>({name:e[0],muscle:e[1],equipment:e[2],reps:e[4],done:false,sets:Array.from({length:e[3]},()=>({reps:'',load:''}))}))};if(name.includes('Overkropp B')&&!data.gym){activeWorkout.exercises.push({name:'Enarms kettlebellroing (alternativ)',muscle:'Rygg',equipment:'16 eller 24 kg',reps:'12–15 per arm',done:false,sets:[{reps:'',load:''},{reps:'',load:''}]},{name:'Liggende beinhev (alternativ)',muscle:'Mage',equipment:'Kroppsvekt',reps:'12–15',done:false,sets:[{reps:'',load:''},{reps:'',load:''}]})}render();setTimeout(()=>document.getElementById('workout')?.scrollIntoView({behavior:'smooth'}),50)}
+function bind(){
+document.getElementById('gymToggle')?.addEventListener('change',e=>{data.gym=e.target.checked;save();render()});
+document.getElementById('startToday')?.addEventListener('click',()=>{let p=dayPlan();if(plans[p])startPlan(p);else{tab='training';render()}});
+document.querySelectorAll('[data-start]').forEach(b=>b.addEventListener('click',()=>startPlan(b.dataset.start)));
+document.getElementById('closeWorkout')?.addEventListener('click',()=>{activeWorkout=null;render()});
+document.querySelectorAll('.setrow input[data-i]').forEach(inp=>inp.addEventListener('input',e=>{let t=e.target;activeWorkout.exercises[+t.dataset.i].sets[+t.dataset.j][t.dataset.k]=t.value}));
+document.querySelectorAll('.done').forEach(c=>c.addEventListener('change',e=>activeWorkout.exercises[+e.target.dataset.i].done=e.target.checked));
+document.getElementById('finishWorkout')?.addEventListener('click',()=>{activeWorkout.note=document.getElementById('workoutNote').value;data.logs.push({...activeWorkout,date:new Date().toISOString()});save();activeWorkout=null;tab='today';render()});
+document.getElementById('saveWeight')?.addEventListener('click',()=>{let x=+document.getElementById('weightInput').value;if(x>0){data.weights.push({kg:x,date:new Date().toISOString()});save();render()}});
+document.getElementById('saveProfile')?.addEventListener('click',()=>{data.profile.protein=+document.getElementById('proteinInput').value||150;data.profile.calories=+document.getElementById('calInput').value||2475;data.profile.height=+document.getElementById('heightInput').value||188;data.profile.age=+document.getElementById('ageInput').value||32;save();render()});
+document.getElementById('exportData')?.addEventListener('click',()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='trainlog-backup.json';a.click();URL.revokeObjectURL(a.href)});
+document.getElementById('importData')?.addEventListener('change',async e=>{try{let f=e.target.files[0];if(!f)return;let incoming=JSON.parse(await f.text());if(!incoming.logs||!incoming.profile)throw Error();data={...defaults,...incoming};save();render();alert('Data importert.')}catch(err){alert('Filen kunne ikke importeres.')}})
+document.getElementById('cardioBtn')?.addEventListener('click',()=>{let name=prompt('Type kondisjonsøkt (hoppetau, bakkedrag eller løping):');if(!name)return;let detail=prompt('Varighet / intervaller / distanse:')||'';data.logs.push({name:'Kondisjon – '+name,date:new Date().toISOString(),exercises:[{name,sets:[{reps:detail,load:''}]}],note:''});save();render()})
+}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.tab;activeWorkout=null;render()}));
+render();
+</script>
+</body>
+</html>
