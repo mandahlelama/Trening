@@ -114,7 +114,12 @@ function moreHTML(){return `<div class="eyebrow">Personlig</div><h1>Innstillinge
 function startPlan(name){let arr=plans[name]||[];activeWorkout={name,started:new Date().toISOString(),note:'',exercises:arr.filter(e=>{if(!data.gym&&['Pullups','Dips','Hengende beinhev'].includes(e[0]))return false;if(!data.gym&&e[0]==='Nedtrekk med strikk')return false;return true}).map(e=>({name:e[0],muscle:e[1],equipment:e[2],reps:e[4],done:false,sets:Array.from({length:e[3]},()=>({reps:'',load:''}))}))};if(name.includes('Overkropp B')&&!data.gym){activeWorkout.exercises.push({name:'Enarms kettlebellroing (alternativ)',muscle:'Rygg',equipment:'16 eller 24 kg',reps:'12–15 per arm',done:false,sets:[{reps:'',load:''},{reps:'',load:''}]},{name:'Liggende beinhev (alternativ)',muscle:'Mage',equipment:'Kroppsvekt',reps:'12–15',done:false,sets:[{reps:'',load:''},{reps:'',load:''}]})}render();setTimeout(()=>document.getElementById('workout')?.scrollIntoView({behavior:'smooth'}),50)}
 function bind(){
 document.getElementById('gymToggle')?.addEventListener('change',e=>{data.gym=e.target.checked;save();render()});
-document.getElementById('startToday')?.addEventListener('click',()=>{let p=dayPlan();if(plans[p])startPlan(p);else{tab='training';render()}});
+document.getElementById('startToday')?.addEventListener('click',()=>{
+  let p=dayPlan();
+  tab='training';
+  if(plans[p]) startPlan(p);
+  else render();
+});
 document.querySelectorAll('[data-start]').forEach(b=>b.addEventListener('click',()=>startPlan(b.dataset.start)));
 document.getElementById('closeWorkout')?.addEventListener('click',()=>{activeWorkout=null;render()});
 document.querySelectorAll('.setrow input[data-i]').forEach(inp=>inp.addEventListener('input',e=>{let t=e.target;activeWorkout.exercises[+t.dataset.i].sets[+t.dataset.j][t.dataset.k]=t.value}));
