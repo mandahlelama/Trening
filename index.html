@@ -1,0 +1,450 @@
+# TRAINLOG – personlig treningsdagbok
+
+Bygg en komplett, fungerende personlig treningsapp for iPhone. Appen skal være en kombinasjon av treningsdagbok, treningsplanlegger, kostholdslogg og personlig progresjonsassistent.
+
+## 1. Design og brukeropplevelse
+
+Dette er den viktigste designinstruksen:
+
+Appen skal ha et **lyst, svært minimalistisk og tidløst design**.
+
+Visuell retning:
+- Inspirert av gammeldagse treningsdagbøker, papir og blyant.
+- Varm, lys bakgrunn – gjerne off-white eller papirfarge.
+- Mørk grå eller nesten svart tekst.
+- Diskrete blyantaktige linjer og håndtegnede detaljer.
+- Enkel typografi med god lesbarhet.
+- God luft mellom elementene.
+- Små, diskrete ikoner.
+- Ingen sterke farger, gradienter eller unødvendige animasjoner.
+- Ingen store fargerike dashboardkort.
+- Ingen overdreven bruk av grafer.
+- Ingen gamification, poeng, medaljer eller masete varsler.
+
+Tenk: en moderne, digital treningsdagbok skrevet med blyant.
+
+**Brukeropplevelsen skal være ekstremt intuitiv.**
+- De viktigste funksjonene skal være tilgjengelige med ett trykk.
+- Det skal være enkelt å starte en økt og registrere et sett.
+- Vis bare informasjon som er relevant akkurat nå.
+- Skjul avanserte detaljer til brukeren ber om dem.
+- Unngå unødvendige bekreftelser og spørsmål.
+- Ikke overless skjermbildene med informasjon.
+- Bruk korte, naturlige tekster.
+- Appen skal fungere godt på iPhone og være enkel å bruke med én hånd.
+
+## 2. Hovedmeny
+
+Bruk maksimalt fem hovedområder:
+
+1. **I dag** – dagens økt, status og neste steg.
+2. **Trening** – treningsprogram, øvelser og historikk.
+3. **Kosthold** – mat, kalorier og protein.
+4. **Fremgang** – vekt, kroppsmål og treningsprogresjon.
+5. **Mer** – utstyr, innstillinger, restitusjon og eksport.
+
+Ikke legg til flere hovedmenypunkter uten at det er nødvendig.
+
+## 3. Personlige mål og kroppsdata
+
+- Høyde: 188 cm
+- Vekt: ca. 90 kg
+- Alder: 32 år
+- Kjønn: Mann
+- Proteinmål: ca. 150 g daglig
+- Estimert vedlikehold: 2850–3050 kcal
+- Tidligere foreslått mål ved moderat vektnedgang: ca. 2475 kcal
+
+Alle tall skal kunne endres.
+
+Hovedmålet er å bygge en muskuløs, atletisk fysikk med:
+- Brede skuldre.
+- Stor brystmuskulatur.
+- Bred V-formet rygg.
+- Større armer og underarmer.
+- Sterk og synlig kjernemuskulatur.
+- Sterke bein og sete.
+- God kondisjon, utholdenhet og eksplosivitet.
+
+## 4. Tilgjengelig utstyr
+
+Appen må alltid ta hensyn til dette utstyret:
+
+**Fast tilgjengelig hjemme:**
+- Kroppsvekt.
+- Kettlebell på 16 kg.
+- Kettlebell på 24 kg.
+- Tungt treningsstrikk.
+- Hoppetau på 0,5 kg.
+
+**Tilgjengelig på utegym:**
+- Pullupbar.
+- Dipsbar.
+- Gymringer.
+
+Brukeren skal kunne angi om han har tilgang på utegym den aktuelle dagen.
+
+Gymringer skal bare foreslås når utegym er valgt som tilgjengelig. Appen skal kunne bruke ringene til relevante øvelser som ringroing, ringpushups og andre passende ringøvelser.
+
+Ikke forutsett tilgang på manualer, treningsapparater eller andre vekter.
+
+Ikke forutsett at strikk kan festes sikkert. Nedtrekk med strikk krever et egnet høyt festepunkt.
+
+Pullups, dips og hengende beinhev krever egnet utstyr på utegym.
+
+Appen skal kunne foreslå alternativer når utstyr mangler.
+
+## 5. Fast treningsprogram
+
+Fire styrkeøkter per uke. Standard er to arbeidssett per øvelse.
+
+### Mandag – Overkropp A
+- Pushups – 2 × 12–20
+- Enarms kettlebellroing – 2 × 12–15 per arm
+- Roing med tungt strikk – 2 × 12–15
+- Pike pushups – 2 × 8–12
+- Sidehev med strikk – 2 × 12–15
+- Liggende beinhev – 2 × 12–15
+
+### Tirsdag – Underkropp A
+- Goblet squat – 2 × 15
+- Bulgarian split squat – 2 × 12 per bein
+- Kettlebell rumensk markløft – 2 × 12–15
+- Ettbeins glute bridge – 2 × 12 per bein
+- Lårcurl med strikk – 2 × 15
+- Tåhev – 2 × 20
+
+Kettlebellmarkløft skal kunne gjennomføres med 16 eller 24 kg. Registrer alltid faktisk belastning.
+
+### Torsdag – Overkropp B
+- Pullups – 2 × 5–10
+- Dips – 2 × 8–12
+- Føttene hevet pushups – 2 × 10–15
+- Nedtrekk med strikk – 2 × 12–15
+- Face pulls med strikk – 2 × 15
+- Kettlebell skulderpress – 2 × 8–12 per arm
+- Bicepscurl med strikk – 2 × 12–15
+- Diamant-pushups – 2 × 8–12
+- Hengende beinhev – 2 × 8–15
+- Omvendt bicepscurl med strikk – 2 × 12–15
+- Farmer's carry – 2 × 30–60 sekunder per side
+
+Når utegym ikke er tilgjengelig:
+- Bytt pullups med en egnet roøvelse.
+- Bytt dips med en egnet pushupvariant.
+- Bytt hengende beinhev med liggende beinhev.
+- Bytt nedtrekk med enarms kettlebellroing dersom det ikke finnes et sikkert festepunkt.
+
+Kettlebell windmill, 16 kg – 2 × 5 per side, er et alternativ til skulderpress, ikke en automatisk ekstraøvelse.
+
+### Lørdag – Underkropp B
+- Kettlebell sumo squat – 2 × 15
+- Reverse lunges – 2 × 10 per bein
+- Ettbeins kettlebell RDL – 2 × 10 per bein
+- Glute bridge – 2 × 20
+- Sideveis gange med strikk – 2 × 12 per side
+- Crunches – 2 × 20
+
+Ikke legg til nye øvelser i det faste programmet uten at brukeren godkjenner det.
+
+## 6. Øvelsesbibliotek
+
+Lag et søkbart og enkelt bibliotek med øvelser innen:
+- Bryst.
+- Skuldre.
+- Rygg.
+- Biceps og armer.
+- Underarmer og grep.
+- Mage og kjernemuskulatur.
+- Bein og sete.
+- Kondisjon.
+
+Ta med øvelsene fra treningsprogrammet og disse tilleggene:
+
+- Ringroing.
+- Ringpushups.
+- Kettlebell windmill.
+- Kettlebellkompleks.
+- Wrist curls.
+- Reverse wrist curls.
+- Dragon raises.
+- Ekstern rotasjon med strikk.
+
+Hver øvelse skal ha navn, muskelgruppe, nødvendig utstyr, kort teknikkbeskrivelse, vanlige feil, anbefalte repetisjoner og historiske resultater.
+
+Kettlebellkompleks er en egen brukerdefinert øvelse, ikke kettlebell halo. Én sekvens består av:
+1. Curl mot venstre side av hodet.
+2. Curl mot høyre side av hodet.
+3. Curl opp og bak hodet.
+4. Vanlig bicepscurl.
+5. En ny vanlig bicepscurl.
+
+Bruk 16 kg. Registrer komplette sekvenser, ikke enkeltbevegelser. Tidligere dosering: 2–3 sett × 5–8 sekvenser.
+
+Wrist curls og reverse wrist curls skal ikke foreslås dersom de fremkaller smerter i venstre albue.
+
+## 7. Treningslogg
+
+Dette er en av appens viktigste funksjoner.
+
+Når brukeren starter en økt:
+- Vis dagens plan.
+- Vis forrige resultat for hver øvelse.
+- Vis foreslått mål for dagens økt.
+- La brukeren registrere repetisjoner og belastning direkte.
+- La brukeren krysse av fullførte øvelser.
+- La brukeren legge til kommentarer og RIR/RPE.
+- La brukeren bytte øvelse dersom utstyr mangler.
+
+Det skal være svært enkelt å registrere sett. Unngå unødvendige skjemaer.
+
+Appen skal automatisk hente siste registrerte resultat for øvelsen.
+
+Skill tydelig mellom planlagte og gjennomførte resultater. Ikke finn på manglende tall.
+
+## 8. Progresjonssystem
+
+Bruk dobbel progresjon:
+1. Start innenfor repetisjonsområdet.
+2. Øk repetisjonene gradvis.
+3. Når alle sett når øvre grense med god teknikk, øk belastningen eller vanskelighetsgraden.
+4. Gå tilbake til nedre del av området og bygg opp igjen.
+
+Når vekten ikke kan økes:
+- Øk repetisjoner ved behov.
+- Bruk langsommere senkefase.
+- Legg inn pauser.
+- Bruk større bevegelsesutslag.
+- Bruk ettbeins- eller enarmsvarianter.
+- Velg vanskeligere kroppsvektvarianter.
+
+Ikke anta at flere repetisjoner alltid er bedre.
+
+Standard intensitet:
+- 1–3 repetisjoner i reserve.
+- 60–120 sekunder pause.
+- Kontrollert teknikk.
+- Ikke press alle sett til fullstendig utmattelse.
+
+Registrer RIR eller RPE.
+
+Appens forslag skal bygge på faktiske loggede data. Ikke gi generiske progresjonsvarsler uten grunnlag.
+
+## 9. Kondisjonslogg
+
+Egen, enkel registrering for:
+
+**Hoppetau – 0,5 kg**
+- Standard: 10 × 50 sekunder, 10 sekunder pause.
+- Alternativ: 5 × 2 minutter, 20 sekunder pause.
+- Registrer intervaller, arbeidstid, pauser, total tid og intensitet.
+- Registrer eventuelle smerter i legger, føtter eller akillessener.
+
+**Bakkedrag**
+- Standard: 6 × 15–20 sekunder.
+- Rolig gange ned som pause.
+- Registrer antall drag, varighet, stigning, pause og intensitet.
+- Ikke kombiner automatisk med tung beinøkt.
+
+**Løping**
+- Registrer distanse, tid, tempo, puls hvis tilgjengelig og opplevd intensitet.
+
+Mulig ukestruktur:
+- Onsdag: Bakkedrag.
+- Fredag: Hoppetau.
+- Søndag: Hvile eller rolig gåtur.
+
+Dette skal være fleksibelt.
+
+## 10. Kostholdslogg
+
+Lag en enkel kostholdsdel som viser:
+- Kalorier.
+- Protein.
+- Karbohydrater.
+- Fett.
+- Fiber.
+
+Daglig proteinmål: 150 g.
+
+Kalorimål skal kunne justeres mellom:
+- Vedlikehold.
+- Muskelbygging.
+- Moderat fettredusering.
+
+Brukeren skal kunne:
+- Legge inn mat manuelt.
+- Registrere gram og porsjoner.
+- Lagre måltider.
+- Lagre favorittmåltider.
+- Registrere drikke og kosttilskudd.
+- Se hvor mye protein og kalorier som gjenstår.
+
+Matberegninger skal kunne redigeres. Skill mellom estimert og nøyaktig næringsinnhold.
+
+Legg inn disse matvarene som mulige hurtigvalg:
+- Egg, kjøttdeig, tunfisk, peppermakrell, kokt skinke, medisterkaker.
+- Cottage cheese, proteinmelk, proteinyoghurt, kefir.
+- Brie, parmesan.
+- Poteter, pasta, ris, havregryn, banan, hjemmelagde rundstykker.
+- Smør, olivenolje, mandler, pesto, honning, sjokolade.
+- LobNobs, fuet, kakao og helmelk.
+
+Favorittfrokost som kan lagres og redigeres:
+- 200 g kjøttdeig.
+- 4 egg.
+- Litt smør.
+- 1 banan.
+- 1 glass kefir.
+
+Tidligere estimat: ca. 970–1125 kcal og 71–76 g protein.
+
+## 11. Kroppsvekt og kroppsmål
+
+Registrer:
+- Kroppsvekt.
+- Midjemål.
+- Brystmål.
+- Overarmsmål.
+- Underarmsmål.
+- Lårmål.
+- Eventuell fettprosent.
+- Bilder av fysikkutvikling.
+
+Vis utvikling over tid på en enkel og oversiktlig måte.
+
+Bruk ukentlige gjennomsnittsvekter og trendlinjer. Ikke overreager på daglige vektendringer.
+
+Kaloribehovet skal kunne justeres ut fra faktisk vektutvikling.
+
+## 12. Restitusjon og smerter
+
+En enkel daglig registrering av:
+- Søvn.
+- Energi.
+- Muskelstølhet.
+- Treningslyst.
+- Smerter.
+- Opplevd restitusjon.
+
+Det er tidligere registrert langvarige smerter på innsiden av venstre albue, blant annet ved enkelte trekkbevegelser, pullups og statisk heng.
+
+Appen skal:
+- La brukeren registrere smerte fra 0–10.
+- Registrere hvilken øvelse som utløser smerte.
+- Registrere om smerten kommer under eller etter trening.
+- Ikke automatisk foreslå økt belastning ved registrert smerte.
+- Foreslå å redusere eller stoppe en provoserende øvelse.
+- Anbefale fysioterapeut ved vedvarende eller tilbakevendende smerter.
+
+Ved dårlig søvn, energi eller restitusjon skal appen kunne foreslå redusert volum, rolig kondisjon eller hvile.
+
+## 13. Kosttilskudd
+
+Enkel avkrysning og registrering av:
+- Kreatin.
+- Ashwagandha / KSM-66.
+
+Registrer dosering, tidspunkt, startdato og eventuelle opplevde effekter eller bivirkninger. Ikke gi automatiske medisinske påstander.
+
+## 14. Treningshistorikk som skal legges inn
+
+Legg inn disse faktiske registreringene:
+
+**17. desember 2026**
+- Bulgarian split squat: 2 × 15 per bein.
+- Markløft med tungt strikk: 2 × 30.
+- Goblet squat, 16 kg: 2 × 15.
+- Diamant-pushups: 2 × 10.
+- Kettlebellkompleks: 4 × 10.
+
+**25. desember 2026**
+- Overkropp B.
+- Enarms kettlebellroing i stedet for nedtrekk med strikk.
+- Kettlebell windmill, 16 kg: 2 × 5 per side i stedet for skulderpress.
+- Andre øvelser ble gjennomført, men eksakte repetisjoner er ikke registrert.
+
+**28. desember 2026**
+- Overkropp A: fullført.
+- Bakkedrag: 5 × 20 sekunder.
+- Hoppetau, 0,5 kg: 10 × 50 sekunder.
+- Pause hoppetau: 10 sekunder.
+
+Ikke fyll inn ukjente resultater.
+
+## 15. Dashboard – «I dag»
+
+Dette skal være appens viktigste skjerm.
+
+Vis kun det som er nødvendig:
+- Dagens dato.
+- Dagens treningsøkt.
+- En tydelig knapp for å starte økten.
+- Dagens øvelser.
+- Forrige resultat og dagens mål.
+- Om utegym er tilgjengelig.
+- Dagens proteinstatus.
+- Eventuelt en kort progresjonsmerknad.
+
+Hold skjermen rolig og luftig. Ikke vis alle statistikker samtidig.
+
+## 16. Tekniske krav
+
+Bygg første versjon som en Progressive Web App (PWA) som kan installeres på iPhone fra Safari.
+
+Teknologi:
+- HTML.
+- CSS.
+- Vanilla JavaScript.
+- LocalStorage for lagring i første versjon.
+- Ingen betalingspliktige tjenester.
+- Ingen backend i første versjon.
+- Ingen innlogging i første versjon.
+
+Krav:
+- Appen skal fungere på iPhone.
+- Responsivt design.
+- Fungerende navigasjon.
+- Alle knapper skal ha reell funksjon.
+- Data skal lagres automatisk.
+- Data skal overleve at appen lukkes.
+- Mulighet for å eksportere og importere alle data som JSON.
+- Ingen personlige trenings- eller kostholdsdata i et offentlig GitHub-repository.
+- Koden skal være ryddig og enkel å videreutvikle.
+
+Ikke lag en statisk demonstrasjon eller en prototype med døde knapper. Bygg en faktisk fungerende app.
+
+## 17. Prioritering
+
+Bygg i denne rekkefølgen:
+
+**Første versjon**
+1. Design og navigasjon.
+2. Dashboard.
+3. Treningsprogram.
+4. Treningslogg med lagring.
+5. Historikk og progresjon.
+6. Utstyrstilpasning.
+7. JSON-eksport og import.
+
+**Andre versjon**
+1. Kostholdslogg.
+2. Kroppsvekt og kroppsmål.
+3. Kondisjonslogg.
+4. Restitusjon.
+
+**Senere**
+1. Grafer og mer avansert analyse.
+2. Smarte treningsforslag.
+3. AI-assistent.
+4. Synkronisering mellom enheter.
+
+Ikke prøv å bygge alt på én gang. Få første versjon stabil og brukbar før du bygger videre.
+
+## Det viktigste prinsippet
+
+TRAINLOG skal føles som en enkel, personlig treningsdagbok.
+
+Ikke som et treningssenter, ikke som et sosialt nettverk og ikke som et komplisert analyseverktøy.
+
+**Lyst. Minimalistisk. Blyant og papir. Intuitivt. Ingen mas.**
